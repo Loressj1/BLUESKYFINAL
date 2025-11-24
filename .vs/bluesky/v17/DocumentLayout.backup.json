@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\final\\bluesky\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C20D1E59-80CF-42B4-BFD5-004DC06035AE}|bluesky\\bluesky.csproj|c:\\final\\bluesky\\bluesky\\evaluaciones\\evaluacionwordbasico.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C20D1E59-80CF-42B4-BFD5-004DC06035AE}|bluesky\\bluesky.csproj|solutionrelative:bluesky\\evaluaciones\\evaluacionwordbasico.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C20D1E59-80CF-42B4-BFD5-004DC06035AE}|bluesky\\bluesky.csproj|c:\\final\\bluesky\\bluesky\\evaluaciones\\evaluacionpowerpointintermedio.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C20D1E59-80CF-42B4-BFD5-004DC06035AE}|bluesky\\bluesky.csproj|solutionrelative:bluesky\\evaluaciones\\evaluacionpowerpointintermedio.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C20D1E59-80CF-42B4-BFD5-004DC06035AE}|bluesky\\bluesky.csproj|c:\\final\\bluesky\\bluesky\\evaluaciones\\evaluacionmarketingdigital.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C20D1E59-80CF-42B4-BFD5-004DC06035AE}|bluesky\\bluesky.csproj|solutionrelative:bluesky\\evaluaciones\\evaluacionmarketingdigital.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C20D1E59-80CF-42B4-BFD5-004DC06035AE}|bluesky\\bluesky.csproj|c:\\final\\bluesky\\bluesky\\evaluaciones\\evaluacionintroduccionsql.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C20D1E59-80CF-42B4-BFD5-004DC06035AE}|bluesky\\bluesky.csproj|solutionrelative:bluesky\\evaluaciones\\evaluacionintroduccionsql.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C20D1E59-80CF-42B4-BFD5-004DC06035AE}|bluesky\\bluesky.csproj|c:\\final\\bluesky\\bluesky\\evaluaciones\\evaluacionherramientasoficcebasica.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C20D1E59-80CF-42B4-BFD5-004DC06035AE}|bluesky\\bluesky.csproj|solutionrelative:bluesky\\evaluaciones\\evaluacionherramientasoficcebasica.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C20D1E59-80CF-42B4-BFD5-004DC06035AE}|bluesky\\bluesky.csproj|c:\\final\\bluesky\\bluesky\\evaluaciones\\evaluacionherramientasdeproceso.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C20D1E59-80CF-42B4-BFD5-004DC06035AE}|bluesky\\bluesky.csproj|solutionrelative:bluesky\\evaluaciones\\evaluacionherramientasdeproceso.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EvaluacionWordBasico.aspx.cs",
+              "DocumentMoniker": "C:\\final\\bluesky\\bluesky\\Evaluaciones\\EvaluacionWordBasico.aspx.cs",
+              "RelativeDocumentMoniker": "bluesky\\Evaluaciones\\EvaluacionWordBasico.aspx.cs",
+              "ToolTip": "C:\\final\\bluesky\\bluesky\\Evaluaciones\\EvaluacionWordBasico.aspx.cs",
+              "RelativeToolTip": "bluesky\\Evaluaciones\\EvaluacionWordBasico.aspx.cs",
+              "ViewState": "AgIAAOIAAAAAAAAAAAAswP0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T07:54:04.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EvaluacionPowerPointIntermedio.aspx.cs",
+              "DocumentMoniker": "C:\\final\\bluesky\\bluesky\\Evaluaciones\\EvaluacionPowerPointIntermedio.aspx.cs",
+              "RelativeDocumentMoniker": "bluesky\\Evaluaciones\\EvaluacionPowerPointIntermedio.aspx.cs",
+              "ToolTip": "C:\\final\\bluesky\\bluesky\\Evaluaciones\\EvaluacionPowerPointIntermedio.aspx.cs",
+              "RelativeToolTip": "bluesky\\Evaluaciones\\EvaluacionPowerPointIntermedio.aspx.cs",
+              "ViewState": "AgIAAN8AAAAAAAAAAAAswPwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T07:53:23.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EvaluacionMarketingDigital.aspx.cs",
+              "DocumentMoniker": "C:\\final\\bluesky\\bluesky\\Evaluaciones\\EvaluacionMarketingDigital.aspx.cs",
+              "RelativeDocumentMoniker": "bluesky\\Evaluaciones\\EvaluacionMarketingDigital.aspx.cs",
+              "ToolTip": "C:\\final\\bluesky\\bluesky\\Evaluaciones\\EvaluacionMarketingDigital.aspx.cs",
+              "RelativeToolTip": "bluesky\\Evaluaciones\\EvaluacionMarketingDigital.aspx.cs",
+              "ViewState": "AgIAAOAAAAAAAAAAAAAswP0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T07:52:29.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EvaluacionIntroduccionSQL.aspx.cs",
+              "DocumentMoniker": "C:\\final\\bluesky\\bluesky\\Evaluaciones\\EvaluacionIntroduccionSQL.aspx.cs",
+              "RelativeDocumentMoniker": "bluesky\\Evaluaciones\\EvaluacionIntroduccionSQL.aspx.cs",
+              "ToolTip": "C:\\final\\bluesky\\bluesky\\Evaluaciones\\EvaluacionIntroduccionSQL.aspx.cs",
+              "RelativeToolTip": "bluesky\\Evaluaciones\\EvaluacionIntroduccionSQL.aspx.cs",
+              "ViewState": "AgIAAOAAAAAAAAAAAAAswP0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T07:51:52.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EvaluacionHerramientasOficceBasica.aspx.cs",
+              "DocumentMoniker": "C:\\final\\bluesky\\bluesky\\Evaluaciones\\EvaluacionHerramientasOficceBasica.aspx.cs",
+              "RelativeDocumentMoniker": "bluesky\\Evaluaciones\\EvaluacionHerramientasOficceBasica.aspx.cs",
+              "ToolTip": "C:\\final\\bluesky\\bluesky\\Evaluaciones\\EvaluacionHerramientasOficceBasica.aspx.cs",
+              "RelativeToolTip": "bluesky\\Evaluaciones\\EvaluacionHerramientasOficceBasica.aspx.cs",
+              "ViewState": "AgIAAOAAAAAAAAAAAAAswP0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T07:50:58.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EvaluacionHerramientasDeProceso.aspx.cs",
+              "DocumentMoniker": "C:\\final\\bluesky\\bluesky\\Evaluaciones\\EvaluacionHerramientasDeProceso.aspx.cs",
+              "RelativeDocumentMoniker": "bluesky\\Evaluaciones\\EvaluacionHerramientasDeProceso.aspx.cs",
+              "ToolTip": "C:\\final\\bluesky\\bluesky\\Evaluaciones\\EvaluacionHerramientasDeProceso.aspx.cs",
+              "RelativeToolTip": "bluesky\\Evaluaciones\\EvaluacionHerramientasDeProceso.aspx.cs",
+              "ViewState": "AgIAAN8AAAAAAAAAAAAswPwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T07:49:54.705Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
